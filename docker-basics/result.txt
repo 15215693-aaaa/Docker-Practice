@@ -1,0 +1,33 @@
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (amd64)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+
+CONTAINER ID   IMAGE                   COMMAND                  CREATED          STATUS                              PORTS                                         NAMES
+4cdc6099984f   hello-world             "/hello"                 1 second ago     Exited (0) Less than a second ago                                                 hello-task
+21589e2af28a   nginx:alpine            "/docker-entrypoint.…"   41 seconds ago   Up 40 seconds                       0.0.0.0:8081->80/tcp, [::]:8081->80/tcp       fullstack-app-frontend-1
+6f06bb869278   fullstack-app-backend   "python app.py"          52 seconds ago   Up 40 seconds                       5000/tcp                                      fullstack-app-backend-1
+1210689c3170   postgres:16             "docker-entrypoint.s…"   2 minutes ago    Up 2 minutes                        5432/tcp                                      fullstack-app-db-1
+9f6bae7890e0   redis:7-alpine          "docker-entrypoint.s…"   2 minutes ago    Up 2 minutes                        6379/tcp                                      fullstack-app-redis-1
+e64b5536554a   compose-app-backend     "python app.py"          5 minutes ago    Up 5 minutes                        0.0.0.0:5000->5000/tcp, [::]:5000->5000/tcp   compose-app-backend-1
+47f70eeb1d09   postgres:16             "docker-entrypoint.s…"   5 minutes ago    Up 5 minutes                        5432/tcp                                      compose-app-db-1
+ad54eb37ea3c   my-python-app           "python app.py"          8 minutes ago    Exited (0) 8 minutes ago                                                          great_wilson
+810cb07ab2f3   nginx                   "/docker-entrypoint.…"   15 minutes ago   Up 15 minutes                       0.0.0.0:8080->80/tcp, [::]:8080->80/tcp       clever_hugle
+ef37b29f6c4d   nginx                   "/docker-entrypoint.…"   19 minutes ago   Exited (0) 15 minutes ago                                                         priceless_tharp
